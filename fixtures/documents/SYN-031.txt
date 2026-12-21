@@ -1,0 +1,11 @@
+SYNTHETIC DEMO RECORD
+Candidate ID: SYN-031
+Name: Fictional Candidate 031
+Email: synthetic31@example.invalid
+Phone: +1-202-555-0130
+Education: Synthetic Nursing Degree
+Experience years: 2
+Skills: patient care; triage; medicine administration; infection control; communication
+Credential: RN-0031
+Project: Clinical Services simulation
+Notes: Fictional evidence for demonstration only.

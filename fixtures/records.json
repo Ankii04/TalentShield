@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SYN-001",
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-001\nName: Fictional Candidate 001\nEmail: synthetic1@example.invalid\nPhone: +1-202-555-0100\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: py programming; sql; api integration; health interoperability; electronic health records; pii protection\nCredential: HIT-0001\nProject: Clinical Technology simulation\nNotes: Fictional evidence for demonstration only.",
+    "cohort": "health-it",
+    "relevance": true
+  },
+  {
+    "id": "SYN-031",
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-031\nName: Fictional Candidate 031\nEmail: synthetic31@example.invalid\nPhone: +1-202-555-0130\nEducation: Synthetic Nursing Degree\nExperience years: 2\nSkills: patient care; triage; medicine administration; infection control; communication\nCredential: RN-0031\nProject: Clinical Services simulation\nNotes: Fictional evidence for demonstration only.",
+    "cohort": "nurse",
+    "relevance": true
+  },
+  {
+    "id": "SYN-061",
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-061\nName: Fictional Candidate 061\nEmail: synthetic61@example.invalid\nPhone: +1-202-555-0160\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: security; linux; networking; incident response; auditability; data redaction\nCredential: SEC-0061\nProject: Information Assurance simulation\nNotes: Fictional evidence for demonstration only.",
+    "cohort": "gov-security",
+    "relevance": true
+  },
+  {
+    "id": "SYN-091",
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-091\nName: Fictional Candidate 091\nEmail: synthetic91@example.invalid\nPhone: +1-202-555-0190\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: python; large language models; retrieval augmented generation; semantic retrieval; quality assurance; rest api\nCredential: AI-0091\nProject: Product Engineering simulation\nNotes: Fictional evidence for demonstration only.",
+    "cohort": "ai-intern",
+    "relevance": true
+  }
+]

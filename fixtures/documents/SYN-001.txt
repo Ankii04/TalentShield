@@ -1,0 +1,11 @@
+SYNTHETIC DEMO RECORD
+Candidate ID: SYN-001
+Name: Fictional Candidate 001
+Email: synthetic1@example.invalid
+Phone: +1-202-555-0100
+Education: Synthetic Computer Science Degree
+Experience years: 2
+Skills: py programming; sql; api integration; health interoperability; electronic health records; pii protection
+Credential: HIT-0001
+Project: Clinical Technology simulation
+Notes: Fictional evidence for demonstration only.

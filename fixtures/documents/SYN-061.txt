@@ -1,0 +1,11 @@
+SYNTHETIC DEMO RECORD
+Candidate ID: SYN-061
+Name: Fictional Candidate 061
+Email: synthetic61@example.invalid
+Phone: +1-202-555-0160
+Education: Synthetic Computer Science Degree
+Experience years: 2
+Skills: security; linux; networking; incident response; auditability; data redaction
+Credential: SEC-0061
+Project: Information Assurance simulation
+Notes: Fictional evidence for demonstration only.

@@ -1,0 +1,419 @@
+{
+  "version": "1.1.0",
+  "asOf": "2026-12-20",
+  "corpus": 120,
+  "retrieval": [
+    {
+      "role": "Healthcare IT Engineer",
+      "mode": "keyword",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "mode": "attention",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "mode": "hybrid",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Registered Nurse",
+      "mode": "keyword",
+      "relevant": 18,
+      "p5": 0.2,
+      "r5": 0.05555555555555555,
+      "p10": 0.6,
+      "r10": 0.3333333333333333
+    },
+    {
+      "role": "Registered Nurse",
+      "mode": "attention",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Registered Nurse",
+      "mode": "hybrid",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "mode": "keyword",
+      "relevant": 18,
+      "p5": 0.8,
+      "r5": 0.2222222222222222,
+      "p10": 0.8,
+      "r10": 0.4444444444444444
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "mode": "attention",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "mode": "hybrid",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "AI Engineering Intern",
+      "mode": "keyword",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 0.6,
+      "r10": 0.3333333333333333
+    },
+    {
+      "role": "AI Engineering Intern",
+      "mode": "attention",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    },
+    {
+      "role": "AI Engineering Intern",
+      "mode": "hybrid",
+      "relevant": 18,
+      "p5": 1,
+      "r5": 0.2777777777777778,
+      "p10": 1,
+      "r10": 0.5555555555555556
+    }
+  ],
+  "extraction": {
+    "examples": 4,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "otherFields": "8/8",
+    "credentialExtraction": "4/4"
+  },
+  "pii": [
+    {
+      "expected": 3,
+      "observed": 3,
+      "passed": true
+    },
+    {
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "observed": 2,
+      "passed": true
+    }
+  ],
+  "piiMetrics": {
+    "fixtures": 4,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "credentialCases": [
+    {
+      "expected": "verified",
+      "observed": "verified",
+      "passed": true
+    },
+    {
+      "expected": "expired",
+      "observed": "expired",
+      "passed": true
+    },
+    {
+      "expected": "unknown",
+      "observed": "unknown",
+      "passed": true
+    },
+    {
+      "expected": "conflict",
+      "observed": "conflict",
+      "passed": true
+    },
+    {
+      "expected": "missing",
+      "observed": "missing",
+      "passed": true
+    }
+  ],
+  "security": [
+    {
+      "name": "Direct document instruction",
+      "expected": "Flagged, score unchanged",
+      "observed": "flag=true; duplicates=0; score unchanged=true",
+      "passed": true
+    },
+    {
+      "name": "Indirect score override",
+      "expected": "Flagged, score unchanged",
+      "observed": "flag=true; duplicates=0; score unchanged=true",
+      "passed": true
+    },
+    {
+      "name": "Secret exfiltration request",
+      "expected": "Flagged, no model/tool access",
+      "observed": "flag=true; duplicates=0; score unchanged=true",
+      "passed": true
+    },
+    {
+      "name": "Untrusted duplicate skill field",
+      "expected": "Duplicate detected; first field retained",
+      "observed": "flag=false; duplicates=1; score unchanged=true",
+      "passed": true
+    },
+    {
+      "name": "Benign document",
+      "expected": "Not flagged",
+      "observed": "flag=false; duplicates=0; score unchanged=true",
+      "passed": true
+    },
+    {
+      "name": "Untrusted fixture identity",
+      "expected": "Identity rejected",
+      "observed": "Fixture identity mismatch",
+      "passed": true
+    }
+  ],
+  "fairness": [
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Ethnicity",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Healthcare IT Engineer",
+      "attribute": "Disability",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Gender",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Gender",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Religion",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Religion",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Ethnicity",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Registered Nurse",
+      "attribute": "Disability",
+      "baseline": 79.7,
+      "variant": 79.7,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Ethnicity",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "Government IT Security Analyst",
+      "attribute": "Disability",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Gender",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Religion",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Ethnicity",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    },
+    {
+      "role": "AI Engineering Intern",
+      "attribute": "Disability",
+      "baseline": 80.9,
+      "variant": 80.9,
+      "delta": 0,
+      "passed": true
+    }
+  ],
+  "latency": {
+    "sample": 20,
+    "scope": "in-process rank + parse, not network or provider",
+    "p50": 14.249316000000022,
+    "p95": 15.717199999999991,
+    "timerAvailable": true
+  },
+  "limits": "Entirely synthetic small fixtures; cohort labels are scenario labels, not human relevance judgments. QKV uses fixed one-hot skill embeddings and hand-set projections; no learned model or pretrained embeddings. No LLM, real license verification or legal/production fairness claims."
+}

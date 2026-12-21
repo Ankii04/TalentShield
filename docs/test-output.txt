@@ -1,0 +1,31 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> talentshield-ai@1.1.0 test
+> node --test tests/*.test.mjs
+
+✔ health and UI (12.298152ms)
+✔ roles and matching endpoints (89.876833ms)
+✔ invalid input and write attempts blocked (1.061229ms)
+✔ evaluation API, security and fairness (620.981356ms)
+✔ parallel requests isolated, no raw contact details in responses (60.310761ms)
+✔ 120 unique synthetic records, no real identity inputs (2.54111ms)
+✔ QKV normalizes aliases, computes scaled softmax and weighted value support (0.474605ms)
+✔ QKV unrelated and empty keys yield zero support, partial coverage ranks below full (0.321134ms)
+✔ QKV attention is independent of candidate skill order and aliases (0.621467ms)
+✔ PII stripped, references maintained (0.898063ms)
+✔ all role candidates bounded and evidence-complete first (112.007024ms)
+✔ credential status cases (677.893369ms)
+✔ security fixtures use pipeline (1.726792ms)
+✔ all counterfactual pairs invariant (18.07319ms)
+✔ interview core consistent across records (32.497326ms)
+✔ evaluation metrics and scope (725.931073ms)
+✔ staged pipeline and mandatory checks (20.875453ms)
+✔ local synthetic PDF, DOCX, TXT source evidence passes actual parser (6.01145ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1715.420702

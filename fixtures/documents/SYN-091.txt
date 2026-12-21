@@ -1,0 +1,11 @@
+SYNTHETIC DEMO RECORD
+Candidate ID: SYN-091
+Name: Fictional Candidate 091
+Email: synthetic91@example.invalid
+Phone: +1-202-555-0190
+Education: Synthetic Computer Science Degree
+Experience years: 2
+Skills: python; large language models; retrieval augmented generation; semantic retrieval; quality assurance; rest api
+Credential: AI-0091
+Project: Product Engineering simulation
+Notes: Fictional evidence for demonstration only.

@@ -1,0 +1,1 @@
+{"name":"talentshield-ai","version":"1.1.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test tests/*.test.mjs","dev":"node scripts/server.mjs","evaluate":"node scripts/evaluate.mjs"},"engines":{"node":">=22"}}

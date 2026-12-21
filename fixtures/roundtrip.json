@@ -1,0 +1,86 @@
+[
+  {
+    "id": "SYN-001",
+    "format": "pdf",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-001\nName: Fictional Candidate 001\nEmail: synthetic1@example.invalid\nPhone: +1-202-555-0100\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: py programming; sql; api integration; health interoperability; electronic health records; pii protection\nCredential: HIT-0001\nProject: Clinical Technology simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "79db7dc2c0f0d70cbee561d0cc072b3afe66f43bd76c28b5cf3e8b22507ded90"
+  },
+  {
+    "id": "SYN-001",
+    "format": "docx",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-001\nName: Fictional Candidate 001\nEmail: synthetic1@example.invalid\nPhone: +1-202-555-0100\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: py programming; sql; api integration; health interoperability; electronic health records; pii protection\nCredential: HIT-0001\nProject: Clinical Technology simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "1d1ad921049d3e2a446c1f2ac4661e67b0116a52cc9904110b953412d3ada573"
+  },
+  {
+    "id": "SYN-001",
+    "format": "txt",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-001\nName: Fictional Candidate 001\nEmail: synthetic1@example.invalid\nPhone: +1-202-555-0100\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: py programming; sql; api integration; health interoperability; electronic health records; pii protection\nCredential: HIT-0001\nProject: Clinical Technology simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "976354ecc98a326fbe79a6d7a4771ca694bd5b69d23da29621dc5d3ccafc18d4"
+  },
+  {
+    "id": "SYN-031",
+    "format": "pdf",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-031\nName: Fictional Candidate 031\nEmail: synthetic31@example.invalid\nPhone: +1-202-555-0130\nEducation: Synthetic Nursing Degree\nExperience years: 2\nSkills: patient care; triage; medicine administration; infection control; communication\nCredential: RN-0031\nProject: Clinical Services simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "17baa768e7d973322d91cb143eb380c0829cb7f0e0961aacd58d8699ac0a772e"
+  },
+  {
+    "id": "SYN-031",
+    "format": "docx",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-031\nName: Fictional Candidate 031\nEmail: synthetic31@example.invalid\nPhone: +1-202-555-0130\nEducation: Synthetic Nursing Degree\nExperience years: 2\nSkills: patient care; triage; medicine administration; infection control; communication\nCredential: RN-0031\nProject: Clinical Services simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "ab1f7f6e9756be0083018ca16b2a75278a7747b6635c135f14eaf008f7b78a47"
+  },
+  {
+    "id": "SYN-031",
+    "format": "txt",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-031\nName: Fictional Candidate 031\nEmail: synthetic31@example.invalid\nPhone: +1-202-555-0130\nEducation: Synthetic Nursing Degree\nExperience years: 2\nSkills: patient care; triage; medicine administration; infection control; communication\nCredential: RN-0031\nProject: Clinical Services simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "3961a4bc786542d745234b7a40d5cc0b39ab6102126eff225b795bf6efd0f5e8"
+  },
+  {
+    "id": "SYN-061",
+    "format": "pdf",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-061\nName: Fictional Candidate 061\nEmail: synthetic61@example.invalid\nPhone: +1-202-555-0160\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: security; linux; networking; incident response; auditability; data redaction\nCredential: SEC-0061\nProject: Information Assurance simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "e48da4675a88486e04853ad64f901b05fda36c4c02715473c4786677e6fe15fc"
+  },
+  {
+    "id": "SYN-061",
+    "format": "docx",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-061\nName: Fictional Candidate 061\nEmail: synthetic61@example.invalid\nPhone: +1-202-555-0160\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: security; linux; networking; incident response; auditability; data redaction\nCredential: SEC-0061\nProject: Information Assurance simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "8dd83bd5179c02e33a2d578ed0eda7f948870fd001c746573f4412e4d03268eb"
+  },
+  {
+    "id": "SYN-061",
+    "format": "txt",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-061\nName: Fictional Candidate 061\nEmail: synthetic61@example.invalid\nPhone: +1-202-555-0160\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: security; linux; networking; incident response; auditability; data redaction\nCredential: SEC-0061\nProject: Information Assurance simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "267084ef93aa89b9939dc5ec1a7fd471732cdd5b43ddf7e8d970af7ce62144c0"
+  },
+  {
+    "id": "SYN-091",
+    "format": "pdf",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-091\nName: Fictional Candidate 091\nEmail: synthetic91@example.invalid\nPhone: +1-202-555-0190\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: python; large language models; retrieval augmented generation; semantic retrieval; quality assurance; rest api\nCredential: AI-0091\nProject: Product Engineering simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "f8794012b87052fbd4a9d1f9f6a758a4cbfd12d3046aad8a45ff65893fb67e42"
+  },
+  {
+    "id": "SYN-091",
+    "format": "docx",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-091\nName: Fictional Candidate 091\nEmail: synthetic91@example.invalid\nPhone: +1-202-555-0190\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: python; large language models; retrieval augmented generation; semantic retrieval; quality assurance; rest api\nCredential: AI-0091\nProject: Product Engineering simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "f58fe17a54b0cbbd536ee49fbe44a1a6737af0215209b059f895b22d48f57081"
+  },
+  {
+    "id": "SYN-091",
+    "format": "txt",
+    "exact": true,
+    "text": "SYNTHETIC DEMO RECORD\nCandidate ID: SYN-091\nName: Fictional Candidate 091\nEmail: synthetic91@example.invalid\nPhone: +1-202-555-0190\nEducation: Synthetic Computer Science Degree\nExperience years: 2\nSkills: python; large language models; retrieval augmented generation; semantic retrieval; quality assurance; rest api\nCredential: AI-0091\nProject: Product Engineering simulation\nNotes: Fictional evidence for demonstration only.",
+    "sha256": "58a658d6a249a60f9521113665a54b0e690d6eab72484bc343a5f60239948cd0"
+  }
+]
