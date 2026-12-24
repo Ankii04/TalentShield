@@ -2,9 +2,65 @@
 
 **Responsible Hiring & Credential Intelligence Lab** — an independent synthetic-data engineering portfolio by Ankit Kumar, designed around the Tryfacta AI Intern Associate workstreams. This is not a Tryfacta product, real recruitment system, or credential verification service.
 
-**Live demo:** https://talentshield-ai-ankit.ankii-3708.chatgpt.site
+**Previously deployed v1.1.0 demo (not automatically updated by this branch):** https://talentshield-ai-ankit.ankii-3708.chatgpt.site
 
-## Run the working demo
+## v2.0.0 — secured synthetic AI engineering lab
+
+The full TalentShield project now has an additional versioned synthetic policy API and OpenAPI 3.1 contract, independent of its existing fictional hiring dashboard. It demonstrates production-oriented patterns without processing real resumes, making employment decisions, claiming genuine license verification, or requiring a paid model.
+
+- **Contract-first integrations:** GET `/openapi.json` and schema-validated `/api/v2/tools/call`. Allowed tools retrieve fictional policy evidence, verify one cited chunk, and inspect the existing fixed QKV implementation.
+- **Scoped retrieval:** two deliberately different fictional policy corpora (Alpha and Beta), sparse-vector cosine similarity, versioned sources, bounded context, a conditional one-retry workflow, and exact-source answers or abstention. This is not a trained embedding model.
+- **Security:** operator-configured bearer tokens, tenant and role mapped only from authentication, fail-closed configuration, strict tool arguments, payload/size and request limits, synthetic PII/instruction rejection, no arbitrary document uploads or tools, reviewer-only policy-evidence approval.
+- **Review + audit:** tenant-scoped, bounded demo activity. Optional local SQLite persists reviews and synthetic audit events across restarts. Worker uses limited process-local state by default. Neither is a real production identity/enterprise audit system.
+- **Optional inference:** locally installed Ollama on loopback can suggest citation ordering only. Exact IDs are validated; final text is reconstructed from sources, with deterministic fallback. No raw user questions, real data or cloud model calls. The model is unmodified and not fine-tuned.
+- **Actual framework integration:** optional `examples/langgraph-client` uses LangChain structured tools (Zod) and LangGraph conditional graph; independent dependency lock. The default application remains dependency-free.
+- **Evaluation:** run the existing synthetic matching/security/fairness suite plus OpenAPI, role isolation, guarded tool, citation, abstention, review and persistence checks.
+
+### Run securely on your computer
+
+Default public demo (synthetic fixtures only): `npm run dev`.
+
+For the secure console, first generate distinct random tokens. For a Unix shell:
+
+```bash
+export TS_ALPHA_VIEW_TOKEN="$(openssl rand -hex 32)"
+export TS_ALPHA_REVIEW_TOKEN="$(openssl rand -hex 32)"
+export TS_BETA_VIEW_TOKEN="$(openssl rand -hex 32)"
+export TS_BETA_REVIEW_TOKEN="$(openssl rand -hex 32)"
+export TS_STATE_DB=./synthetic.sqlite
+npm run dev
+```
+
+Use the appropriate token in the **OpenAPI & tools** page at http://127.0.0.1:5173. Keep these local secrets private; never copy them into a shared screenshot, query string, commit or chat. Without configured tokens the v2 routes fail closed. For optional Ollama inference, set `TS_LOCAL_MODEL` to an already installed local model name before launching. Never assume a model is installed or a live provider has been exercised.
+
+Example authenticated request (synthetic question only):
+
+```bash
+curl -X POST http://127.0.0.1:5173/api/v2/ask \
+  -H "Authorization: Bearer $TS_ALPHA_VIEW_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"query":"How often can staff work from home?","k":1}'
+```
+
+See [production-oriented engineering notes](docs/PRODUCTION_UPGRADE.md), [OpenAPI contract](docs/openapi.json), and [master prompt / follow-on work](docs/MASTER_PROMPT.md). For optional LangGraph example, run `npm ci` and `npm test` within that directory, set `TS_CLIENT_TOKEN` to a viewer token, and invoke `npm run run -- "How often can staff work from home?"` while the server is active.
+
+### Validation commands
+
+```bash
+npm test
+npm run smoke
+npm run evaluate
+npm run build
+npm run openapi
+```
+
+Optional contract validation requires Python jsonschema: `TS_CONTRACT_CHECK=1 npm run smoke`. To include the real LangGraph client in the HTTP smoke, install its pinned dependencies and use `TS_GRAPH_SMOKE=1`.
+
+Optional browser smoke: install Playwright and its headless browser separately; run `TS_BROWSER_SMOKE=1 npm run smoke`. The main server binds localhost by default. The container binds inside its network but Compose publishes to host loopback only.
+
+**Limits:** a portfolio lab with production-oriented design patterns, not a production hiring product. No real PII or candidate uploads, no legal/fairness guarantees, no trained transformers, no external credential registry, no autonomy over hiring, no provider fine-tuning. The synthetic legacy endpoints remain public; only the versioned policy API demonstrates tenant isolation. Real deployment requires a separate reviewed identity, authorization, storage and operational design.
+
+## Original synthetic matching dashboard (v1 workflow preserved)
 
 Requirements: Node.js 22+; no API keys, cloud subscriptions, database or npm dependencies.
 
@@ -15,7 +71,7 @@ npm test
 npm run evaluate  # writes docs/evaluation.json
 ```
 
-The Cloudflare Worker artifact is produced with `npm run build`. The public demo uses server-backed, read-only APIs; review events are session-local in your browser. No real resumes can be uploaded. The server only accepts known synthetic fixture IDs and role/mode choices.
+The Cloudflare Worker artifact is produced with `npm run build`. The original public v1 demo uses server-backed, read-only APIs; review events are session-local in your browser. No real resumes can be uploaded. The server only accepts known synthetic fixture IDs and role/mode choices.
 
 Python document lab (optional):
 

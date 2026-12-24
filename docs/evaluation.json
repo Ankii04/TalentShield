@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "2.0.0",
   "asOf": "2026-12-20",
   "corpus": 120,
   "retrieval": [
@@ -411,8 +411,8 @@
   "latency": {
     "sample": 20,
     "scope": "in-process rank + parse, not network or provider",
-    "p50": 14.249316000000022,
-    "p95": 15.717199999999991,
+    "p50": 29.565381000000116,
+    "p95": 44.03954899999985,
     "timerAvailable": true
   },
   "limits": "Entirely synthetic small fixtures; cohort labels are scenario labels, not human relevance judgments. QKV uses fixed one-hot skill embeddings and hand-set projections; no learned model or pretrained embeddings. No LLM, real license verification or legal/production fairness claims."

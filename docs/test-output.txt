@@ -1,31 +1,12 @@
-npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+TalentShield full v2.0.0 verification (2026-12-24 IST)
 
-> talentshield-ai@1.1.0 test
-> node --test tests/*.test.mjs
-
-✔ health and UI (12.298152ms)
-✔ roles and matching endpoints (89.876833ms)
-✔ invalid input and write attempts blocked (1.061229ms)
-✔ evaluation API, security and fairness (620.981356ms)
-✔ parallel requests isolated, no raw contact details in responses (60.310761ms)
-✔ 120 unique synthetic records, no real identity inputs (2.54111ms)
-✔ QKV normalizes aliases, computes scaled softmax and weighted value support (0.474605ms)
-✔ QKV unrelated and empty keys yield zero support, partial coverage ranks below full (0.321134ms)
-✔ QKV attention is independent of candidate skill order and aliases (0.621467ms)
-✔ PII stripped, references maintained (0.898063ms)
-✔ all role candidates bounded and evidence-complete first (112.007024ms)
-✔ credential status cases (677.893369ms)
-✔ security fixtures use pipeline (1.726792ms)
-✔ all counterfactual pairs invariant (18.07319ms)
-✔ interview core consistent across records (32.497326ms)
-✔ evaluation metrics and scope (725.931073ms)
-✔ staged pipeline and mandatory checks (20.875453ms)
-✔ local synthetic PDF, DOCX, TXT source evidence passes actual parser (6.01145ms)
-ℹ tests 18
-ℹ suites 0
-ℹ pass 18
-ℹ fail 0
-ℹ cancelled 0
-ℹ skipped 0
-ℹ todo 0
-ℹ duration_ms 1715.420702
+Baseline v1.1.0: 18/18 existing tests passed.
+Final core suite: 31/31 Node test cases (includes original 18).
+Optional LangChain/LangGraph client: 3/3 tests passed; npm audit --omit=dev found 0 vulnerabilities after upgrading Zod to 4.6.7.
+Real Node HTTP smoke: passed. Alpha and Beta produced distinct policy answers, reviewer authorization and SQLite persistence verified.
+OpenAPI JSON Schema: 21 actual request/response bodies from 14 HTTP samples validated.
+Real LangGraph client against local HTTP: retrieval plus independent cited-chunk verification passed.
+Policy retrieval: P@1=1.0 and R@1=1.0 on four authored synthetic answerable questions per tenant, one abstention case per tenant. Not independent real-world validation.
+Legacy synthetic evaluation: 120 records, 6/6 security checks, 24/24 counterfactual invariance checks, 5/5 fictional credential checks, extraction F1=1.0 on four authored examples.
+Browser script parsed and HTTP served. Full browser automation could not run: installed Chromium wrapper lacked executable; Playwright headless Chromium download returned 403.
+Ollama adapter tested with mock provider success, invalid ID/omission and timeout/failure fallback; no model installed/run live. Docker configuration reviewed but Docker unavailable locally. No production deployment, trained model, live candidate processing, compliance or general fairness claim.

@@ -1,5 +1,5 @@
 // TalentShield: all inputs are built-in synthetic fixtures, no real-world screening.
-const VERSION='1.1.0'; const AS_OF='2026-12-20';
+const VERSION='2.0.0'; const AS_OF='2026-12-20';
 const taxonomy={
  python:['python','py programming'],sql:['sql','relational queries'],api:['rest api','restful services','api integration'],
  security:['security','security controls','secure systems'],privacy:['privacy','pii protection','data redaction'],cloud:['aws','cloud infrastructure','cloud'],

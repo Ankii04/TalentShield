@@ -2,4 +2,16 @@ services:
   demo:
     build: .
     ports:
-      - "5173:5173"
+      - "127.0.0.1:5173:5173"
+    environment:
+      TS_ALPHA_VIEW_TOKEN: ${TS_ALPHA_VIEW_TOKEN:-}
+      TS_ALPHA_REVIEW_TOKEN: ${TS_ALPHA_REVIEW_TOKEN:-}
+      TS_BETA_VIEW_TOKEN: ${TS_BETA_VIEW_TOKEN:-}
+      TS_BETA_REVIEW_TOKEN: ${TS_BETA_REVIEW_TOKEN:-}
+      TS_STATE_DB: /data/synthetic.sqlite
+    volumes:
+      - synthetic-data:/data
+    init: true
+    read_only: false
+volumes:
+  synthetic-data:

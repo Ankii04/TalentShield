@@ -1,0 +1,1 @@
+{"name":"talentshield-langgraph-client","version":"1.0.0","private":true,"type":"module","scripts":{"run":"node client.mjs","test":"node --test client.test.mjs"},"engines":{"node":">=22"},"dependencies":{"@langchain/core":"1.5.7","@langchain/langgraph":"1.8.2","js-tiktoken":"1.0.21","zod":"4.6.7"}}
